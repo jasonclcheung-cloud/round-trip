@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Round trip 來回</title>
+<meta name="claude:search" content="An illustrated long-read on how twenty Chinese political words, such as 自由 liberty, 民主 democracy and 革命 revolution, travelled to Japan and back between 1860 and 1910. It opens on an 1880 map of China and Japan with the route drawn in blue and red, and moves through sections set on the 1866 dictionary's own pages, yellowed Meiji paper and newsprint, with period photographs, woodblock prints, book covers, a timeline chart and a ruled index of the twenty words, each with its own page. A visual history essay in the manner of a magazine feature.">
+<meta name="author" content="Jason Cheung">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&text=%EC%9E%90%EC%9C%A0%EC%82%AC%ED%9A%8C&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="bar" aria-label="Site">
+  <a class="brand" href="#top">Round trip</a>
+  <span class="bar-links"><a href="#story">The story</a><a href="#words">The twenty words</a><a href="#about">Sources</a></span>
+</nav>
+
+<main>
+<div id="home">
+
+<!-- ============================================================ masthead and map -->
+<header class="mast" id="top">
+  <div class="wrap">
+    <h1>Round trip <span lang="zh-Hant">來回</span></h1>
+    <p class="mast-sub">How the Chinese words for liberty, democracy and revolution went to Japan and came back, <span class="nw">1860–1910</span></p>
+    <p class="mast-date">By Jason Cheung · December 2026</p>
+  </div>
+</header>
+
+<figure class="map">
+  <div class="mapimg">
+    <picture>
+      <source media="(max-width: 700px)" srcset="img/map-tall.jpg" width="1000" height="1250">
+      <img src="img/map-wide.jpg" width="2200" height="1375" alt="Stanford’s 1880 map of China and Japan, with a route drawn from Hong Kong to Tokyo in blue and back by Shanghai to Beijing in red">
+    </picture>
+    <svg class="route r-wide" viewBox="0 0 2560 1600" preserveAspectRatio="none" aria-hidden="true">
+      <path class="leg ja" pathLength="100" d="M1145 1403 C1420 1460 1760 1300 1950 960 S2140 360 2160 184"/>
+      <path class="leg back cn" d="M2150 170 C1900 260 1650 520 1428 735 C1300 620 1080 470 1016 332"/>
+      <path class="head ja" d="M2134 214 L2160 182 L2184 216"/>
+      <path class="head cn" d="M1001 365 L1016 330 L1045 354"/>
+      <g class="dots"><circle cx="1145" cy="1403" r="14"/><circle cx="2175" cy="151" r="14"/><circle cx="1402" cy="747" r="14"/><circle cx="1004" cy="315" r="14"/></g>
+      <g class="labels">
+        <text x="1186" y="1484">Hong Kong <tspan lang="zh-Hant">香港</tspan> 1866</text>
+        <text x="2206" y="166">Tokyo</text><text x="2206" y="214" lang="zh-Hant">東京 1883</text>
+        <text x="1450" y="772">Shanghai <tspan lang="zh-Hant">上海</tspan></text>
+        <text x="1040" y="306">Beijing <tspan lang="zh-Hant">北京</tspan></text>
+        <text class="leg-t ja" x="2140" y="820">to Japan</text>
+        <text class="leg-t cn" x="1690" y="610">and back, 1895–1910</text>
+      </g>
+    </svg>
+    <svg class="route r-tall" viewBox="0 0 1500 1875" preserveAspectRatio="none" aria-hidden="true">
+      <g transform="translate(-920 50)">
+        <path class="leg ja" pathLength="100" d="M1145 1403 C1420 1460 1760 1300 1950 960 S2140 360 2160 184"/>
+        <path class="leg back cn" d="M2150 170 C1900 260 1650 520 1428 735 C1300 620 1080 470 1016 332"/>
+        <path class="head ja" d="M2134 214 L2160 182 L2184 216"/>
+        <path class="head cn" d="M1001 365 L1016 330 L1045 354"/>
+        <g class="dots"><circle cx="1145" cy="1403" r="20"/><circle cx="2175" cy="151" r="20"/><circle cx="1402" cy="747" r="20"/><circle cx="1004" cy="315" r="20"/></g>
+      </g>
+      <g class="labels">
+        <text x="250" y="1548">Hong Kong <tspan lang="zh-Hant">香港</tspan> 1866</text>
+        <text x="1224" y="146" text-anchor="end">Tokyo <tspan lang="zh-Hant">東京</tspan> 1883</text>
+        <text x="516" y="818">Shanghai <tspan lang="zh-Hant">上海</tspan></text>
+        <text x="116" y="352">Beijing <tspan lang="zh-Hant">北京</tspan></text>
+        <text class="leg-t ja" x="1010" y="905" text-anchor="end">to Japan</text>
+        <text class="leg-t cn" x="510" y="420">and back</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption class="credit wrap">Map: Edward Stanford, <cite>Stanford’s Map of the Empires of China and Japan</cite>, London, 1880. Library of Congress. Route and labels added.</figcaption>
+  <div class="slip m1">
+    <div class="mk">
+      <div class="scan" style="aspect-ratio:1200/211"><img src="scans/liberty-1866.jpg" alt="Lobscheid’s dictionary, Hong Kong, 1866: Liberty, freedom from restraint: 自主, 自由, 治己之權, 自操之權, 自主之理"></div>
+      <svg class="ring" viewBox="0 0 100 100" preserveAspectRatio="none" style="left:18.6%;top:12%;width:12.4%;height:54%" aria-hidden="true"><path pathLength="100" d="M14 62 C4 30 30 4 58 6 C88 8 100 36 94 64 C88 92 50 100 24 92 C4 84 2 58 18 36"/></svg>
+    </div>
+    <p class="cap">Hong Kong, 1866. Five ways to say liberty, and the second is 自由.</p>
+  </div>
+  <div class="slip tk m2">
+    <div class="mk">
+      <div class="scan" style="aspect-ratio:1005/210"><img src="scans/liberty-1883.jpg" alt="The Tokyo revision, 1883: Liberty, the same five words plus 無別人拘束" style="width:119.403%"></div>
+      <svg class="ring" viewBox="0 0 100 100" preserveAspectRatio="none" style="left:85.05%;top:-8%;width:16.3%;height:52%" aria-hidden="true"><path pathLength="100" d="M14 62 C4 30 30 4 58 6 C88 8 100 36 94 64 C88 92 50 100 24 92 C4 84 2 58 18 36"/></svg>
+    </div>
+    <p class="cap">Tokyo, 1883. The same five words, and one more.</p>
+  </div>
+</figure>
+
+<!-- ============================================================ opening -->
+<section class="band" id="story">
+  <div class="wrap">
+    <div class="t">
+      <blockquote class="mn vq epi">
+        <p class="v" lang="zh-Hant">西名東譯，<br>失者固多，<br>獨此天成，<br>殆無以易。</p>
+        <p class="tr">Of Western words put into Eastern languages, many are failures. This one alone seems made by heaven. It could hardly be bettered.</p>
+        <footer>Yan Fu in 1903, on <span lang="zh-Hant">自由</span> for “liberty”</footer>
+      </blockquote>
+      <p class="lede">Open a Chinese newspaper and the political words come thick and fast: <a class="w" href="#ziyou" lang="zh-Hant">自由</a> liberty, <a class="w" href="#minzhu" lang="zh-Hant">民主</a> democracy, <a class="w" href="#quanli" lang="zh-Hant">權利</a> rights, <a class="w" href="#shehui" lang="zh-Hant">社會</a> society, <a class="w" href="#jingji" lang="zh-Hant">經濟</a> the economy, <a class="w" href="#geming" lang="zh-Hant">革命</a> revolution. They are written in characters that are thousands of years old, and they feel as though they have always meant what they mean today.</p>
+      <p>They have not. Look up twenty of these ideas in the large English–Chinese dictionary printed in Hong Kong in the 1860s, and only three of the entries give today’s word. By 1910 all twenty were in Chinese print. Most had made a round trip: out of old Chinese books, through the hands of Japanese translators, and back into Chinese with new meanings.</p>
+      <p>This essay follows that trip through the dictionaries, books and newspapers where it can still be seen. At the end are the twenty words themselves, each with its own page of evidence.</p>
+    </div>
+    <figure class="found">
+      <figcaption><b>The twenty words in the 1866 dictionary</b> Three entries already give today’s word, and they are ringed. Under each of the others is what Lobscheid printed instead.</figcaption>
+      <div class="f-grid" id="found-grid"></div>
+    </figure>
+    <nav class="toc" aria-label="Chapters">
+      <span class="toc-h">Contents</span>
+      <a href="#c1">The Hong Kong dictionary of 1866</a>
+      <a href="#c2">The same dictionary in Tokyo</a>
+      <a href="#c3">Old words, new meanings</a>
+      <a href="#c4">The way back</a>
+      <a href="#c5">Yan Fu’s war of words</a>
+      <a href="#c6">Words that went the other way</a>
+      <a href="#c7">What the words still carry</a>
+      <a href="#words">The twenty words</a>
+    </nav>
+  </div>
+</section>
+
+<!-- ============================================================ 1 Hong Kong: set on the dictionary itself -->
+<section id="c1" class="night dict">
+  <figure class="bleed">
+    <div class="px"><img src="img/hk-1864.jpg" width="3000" height="486" alt="Panorama of Hong Kong harbour and the city of Victoria, about 1864, with ships at anchor below the hills" loading="lazy"></div>
+    <figcaption class="wrap">Hong Kong harbour, about 1864, in a five-part panorama by Felice Beato and Henry Hering. Lobscheid’s dictionary was printed here a few years later.</figcaption>
+  </figure>
+  <div class="band">
+    <div class="wrap">
+      <h2>The Hong Kong dictionary of 1866</h2>
+      <div class="t">
+        <figure class="mn spec">
+          <p class="spec-zh" lang="zh-Hant">自由</p>
+          <p class="spec-rd"><span><i>tsz² ˏyau</i> Cantonese</span><span><i>Tsz yú</i> Mandarin</span></p>
+          <figcaption>Lobscheid gives every Chinese word twice: first in Punti, the local Cantonese, then in Mandarin.</figcaption>
+        </figure>
+        <p>Between 1866 and 1869 the <cite>Daily Press</cite> in Hong Kong printed, in four parts, an <cite>English and Chinese Dictionary</cite> by Wilhelm Lobscheid, a German missionary. It runs to some two thousand pages. Each English word is followed by its Chinese equivalents, and each Chinese word by its Cantonese and Mandarin pronunciation: <span lang="zh-Hant">自由</span> is <i>tsz² ˏyau</i>, then <i>Tsz yú</i>.</p>
+        <p>Lobscheid had to find Chinese for the political language of Victorian English. Under <i>Liberty</i> he gives five words, and the second is <span lang="zh-Hant">自由</span>. Under <i>Sovereignty</i> he gives <span lang="zh-Hant">主權</span>, and for “equality of rank”, <span lang="zh-Hant">平等</span>. Of the twenty ideas followed here, those are the only three for which he prints the word used now.</p>
+        <p>Everywhere else the word is missing. Democracy is <span lang="zh-Hant">民政, 眾人管轄</span> and <span lang="zh-Hant">百姓弄權</span>: government by the people, management by the crowd, and “the common people playing with power”. A revolution is <span lang="zh-Hant">變, 亂, 反, 叛</span>: change, disorder, revolt, rebellion. A right is simply <span lang="zh-Hant">權</span>, power, and to maintain your right, in Cantonese, is <span lang="zh-Hant">揸權</span>, to grip the power. A society is a club or a secret society: <span lang="zh-Hant">會, 結社</span>, the Triad Society <span lang="zh-Hant">三合會</span>. And the president of the United States is <span lang="zh-Hant">花旗合部大憲</span>, the great official of the Flowery Flag, <span lang="zh-Hant">花旗</span> being the Cantonese name for the United States.</p>
+      </div>
+      <div class="clips">
+        <figure class="slip">
+          <div class="mk">
+            <div class="scan" style="aspect-ratio:1200/171"><img src="scans/democracy-1866.jpg" alt="Lobscheid, 1866: Democracy, government by the people, 民政, 眾人管轄, 百姓弄權" loading="lazy"></div>
+            <svg class="ring under" viewBox="0 0 100 10" preserveAspectRatio="none" style="left:51.8%;top:95%;width:17%;height:9%" aria-hidden="true"><path pathLength="100" d="M1 5 C 12 1, 22 9, 34 5 S 56 1, 68 5 S 88 9, 99 4"/></svg>
+          </div>
+          <figcaption>Democracy, vol. 2, p. 589. <span lang="zh-Hant">民政, 眾人管轄, 百姓弄權</span>, and no <span lang="zh-Hant">民主</span>.</figcaption>
+        </figure>
+        <figure class="slip">
+          <div class="scan" style="aspect-ratio:1030/222"><img src="scans/revolution-1866.jpg" alt="Lobscheid, 1866: Revolution, rebellion, 變, 亂, 反, 叛, 叛逆, 作亂" style="width:116.505%" loading="lazy"></div>
+          <figcaption>Revolution, vol. 4, p. 1494. <span lang="zh-Hant">變, 亂, 反, 叛</span>.</figcaption>
+        </figure>
+        <figure class="slip">
+          <div class="scan" style="aspect-ratio:1200/296"><img src="scans/right-1866.jpg" alt="Lobscheid, 1866: Right, including the right of citizens, 百姓嘅權, 民之權" loading="lazy"></div>
+          <figcaption>Right, vol. 4, p. 1499. The right of citizens is <span lang="zh-Hant">百姓嘅權, 民之權</span>.</figcaption>
+        </figure>
+        <figure class="slip">
+          <div class="scan" style="aspect-ratio:1186/122"><img src="scans/president-1866.jpg" alt="Lobscheid, 1866: the president of the United States, 花旗合部大憲" style="width:101.180%;margin-left:-1.180%" loading="lazy"></div>
+          <figcaption>President, vol. 3, p. 1362. The president of the United States is <span lang="zh-Hant">花旗合部大憲</span>.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 2 Tokyo: Meiji paper -->
+<section id="c2" class="band meiji">
+  <div class="wrap">
+    <h2>The same dictionary in Tokyo, 1883</h2>
+    <div class="t">
+      <figure class="mn por oval">
+        <img src="img/inoue.jpg" width="560" height="819" alt="Portrait photograph of Inoue Tetsujirō" loading="lazy">
+        <figcaption>Inoue Tetsujirō (1856–1944), as director of the College of Literature at the Imperial University of Tokyo.</figcaption>
+      </figure>
+      <p>Seventeen years later the dictionary turned up in Tokyo. In 1883–84 Inoue Tetsujirō, a young philosopher who had helped compile a Tokyo dictionary of philosophical terms, <span lang="zh-Hant">哲學字彙</span>, in 1881, published a “revised and enlarged” edition. In all twenty entries followed here he kept Lobscheid’s Chinese almost word for word, even the Cantonese: “I have a right to it” is still <span lang="zh-Hant">實係我嘅</span>.</p>
+      <p>He added a little. Under <i>Congress</i> he put “national congress, <span lang="zh-Hant">國會</span>”, and under <i>Republic</i> <span lang="zh-Hant">民主之國</span>, a phrase from a Chinese translation of international law printed in Beijing in 1864.</p>
+      <p>He also left out words that Japanese writers were already using. They had been calling republics <span lang="zh-Hant">共和</span> since 1845, and revolutions <span lang="zh-Hant">革命</span> since Fukuzawa Yukichi’s books of the late 1860s, but neither word appears in these entries. The dictionary had fallen behind the language.</p>
+    </div>
+    <div class="clips three">
+      <figure class="slip">
+        <div class="mk">
+          <div class="scan" style="aspect-ratio:1005/102"><img src="scans/republic-1883.jpg" alt="Inoue’s revision, 1883: Republic, 眾政之邦, 眾政之國, 公共之政, 合眾政治之國, 民主之國" style="width:119.403%" loading="lazy"></div>
+          <svg class="ring" viewBox="0 0 100 100" preserveAspectRatio="none" style="left:36.57%;top:44%;width:21.94%;height:60%" aria-hidden="true"><path pathLength="100" d="M14 62 C4 30 30 4 58 6 C88 8 100 36 94 64 C88 92 50 100 24 92 C4 84 2 58 18 36"/></svg>
+        </div>
+        <figcaption>Republic, p. 896. Lobscheid’s three, plus <span lang="zh-Hant">合眾政治之國</span> and <span lang="zh-Hant">民主之國</span>.</figcaption>
+      </figure>
+      <figure class="slip">
+        <div class="scan" style="aspect-ratio:1005/111"><img src="scans/congress-1883.jpg" alt="Inoue’s revision, 1883: Congress, a meeting of individuals, 會, 公會; national congress, 國會" style="width:119.403%" loading="lazy"></div>
+        <figcaption>Congress, p. 298. “National congress, <span lang="zh-Hant">國會</span>”.</figcaption>
+      </figure>
+      <figure class="slip">
+        <div class="scan" style="aspect-ratio:1000/101"><img src="scans/democracy-1883.jpg" alt="Inoue’s revision, 1883: Democracy, 民政, 眾人管轄, 百姓弄權, 推民自主之國政" style="width:120%" loading="lazy"></div>
+        <figcaption>Democracy, p. 370. Still no <span lang="zh-Hant">民主</span>.</figcaption>
+      </figure>
+    </div>
+    <figure class="wide">
+      <img src="img/rokumeikan-1887.jpg" width="1280" height="639" alt="Colour woodblock print: women in Western bustle dresses at stalls under flags and lanterns in a large hall" loading="lazy">
+      <figcaption>Tokyo in the 1880s. Noblewomen in Western dress at a charity bazaar in the Rokumeikan, in a woodblock print by Yōshū Chikanobu, 1887.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================================================ 3 Old words -->
+<section id="c3">
+  <figure class="bleed">
+    <div class="px"><img src="img/constitution-1889.jpg" width="1920" height="760" alt="Colour woodblock print of crowds, carriages and flags, with a ceremony hall at the right" loading="lazy"></div>
+    <figcaption class="wrap">Celebrating the promulgation of the Meiji Constitution, 1889. The top three sheets of a nine-sheet woodblock print by Kobayashi Ikuhide, Honolulu Museum of Art.</figcaption>
+  </figure>
+  <div class="band">
+    <div class="wrap">
+      <h2>Old words, new meanings</h2>
+      <div class="t">
+        <p>Japan was translating the West at speed. After the Meiji Restoration of 1868 the new government wanted law codes, a constitution and a parliament, and its translators needed words for all of them. Often they did not invent words. They reached for old Chinese ones, known to anyone educated in the classics in Japan, Korea or China, and gave them new work to do.</p>
+        <figure class="mn vq">
+          <p class="v" lang="zh-Hant">湯武革命，<br>順乎天<br>而應乎人</p>
+          <figcaption>Tang and Wu changed the mandate, obeying Heaven and answering the people. <cite>Book of Changes</cite>.</figcaption>
+        </figure>
+        <p>In the <cite>Book of Changes</cite>, <span lang="zh-Hant">革命</span> is what happens when Heaven takes its mandate from a bad king and gives it to a new dynasty. Fukuzawa Yukichi used it for the revolutions of the West: “when a government is suddenly overturned by war, it is called <span lang="zh-Hant">革命</span>.”</p>
+        <figure class="mn pair">
+          <div class="por oval"><img src="img/fukuzawa.jpg" width="560" height="736" alt="Portrait photograph of Fukuzawa Yukichi" loading="lazy"></div>
+          <div class="por"><img src="img/seiyo-1866.jpg" width="388" height="565" alt="Title page of Seiyō jijō, with the title 西洋事情 in large characters and the date 慶應二年" loading="lazy"></div>
+          <figcaption>Fukuzawa Yukichi (1835–1901), and the title page of his <span lang="zh-Hant">西洋事情</span>, <cite>Conditions in the West</cite>, dated 1866.</figcaption>
+        </figure>
+        <p><span lang="zh-Hant">社會</span> was a gathering of villagers for the festival of the god of the soil. On 14 January 1875 a Tokyo newspaper printed it with the reading <span lang="ja">ソサイチー</span>, “society”. Before that, Japanese translators had tried <span lang="zh-Hant">交際, 仲間</span> and <span lang="zh-Hant">社中</span>. <span lang="zh-Hant">經濟</span>, short for <span lang="zh-Hant">經世濟民</span>, meant “ordering the world and relieving the people”: the art of government. In Japan it came to mean the economy. And <span lang="zh-Hant">共和</span> was the name given to fourteen years in the ninth century <span class="sc">bce</span> when, after a king had fled, two ministers governed in his place. In 1845 the Japanese geographer Mitsukuri Shōgo used it for countries without kings.</p>
+        <p>The scholar Chen Liwei puts words like these in a group of their own: classical Chinese words that Japan used for Western ideas, and that came back to China with their new meanings. Eleven of the twenty words here belong to it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 4 The way back -->
+<section id="c4">
+  <figure class="bleed">
+    <div class="px"><img src="img/yokohama-1860.jpg" width="2600" height="946" alt="Colour woodblock bird’s-eye view of Yokohama port, with the town along the shore and sailing ships in the bay" loading="lazy"></div>
+    <figcaption class="wrap">Yokohama, where Liang Qichao would edit his journals nearly forty years later, in a woodblock map of the newly opened port by Hashimoto Sadahide, 1859–60.</figcaption>
+  </figure>
+  <div class="band">
+    <div class="wrap">
+      <h2>The way back, after 1895</h2>
+      <div class="t">
+        <p>At first, much of the traffic ran the other way. Japanese translators read Chinese books about the West, and English–Chinese dictionaries like Lobscheid’s were used in making Japan’s own. Then, in 1895, China lost a war to Japan.</p>
+        <figure class="mn pair">
+          <div class="por oval"><img src="img/liang.jpg" width="560" height="657" alt="Portrait photograph of Liang Qichao" loading="lazy"></div>
+          <div class="por"><img src="img/xinmin-1902.jpg" width="720" height="1172" alt="Cover of the first issue of 新民叢報, the title in large characters over a world map" loading="lazy"></div>
+          <figcaption>Liang Qichao (1873–1929), photographed in 1910, and the first issue of his <span lang="zh-Hant">新民叢報</span>, 1902.</figcaption>
+        </figure>
+        <p>After the defeat, Chinese students and exiles went to Japan in growing numbers, and they read Japanese books. In Yokohama the exiled reformer Liang Qichao edited the journals <span lang="zh-Hant">清議報</span> (1898–1901) and <span lang="zh-Hant">新民叢報</span> (1902–07). At its height <span lang="zh-Hant">新民叢報</span> is said to have sold 13,000 copies. In Tokyo, Chinese students started a journal, <span lang="zh-Hant">譯書彙編</span> (1900), to translate Japanese works on politics, economics and education. By one count, translations from Japanese made up 62 per cent of all the books translated into Chinese between 1902 and 1904.</p>
+        <figure class="in">
+          <img src="img/sun-1900.jpg" width="1400" height="969" alt="Group photograph of six men, three seated and three standing, some in Japanese dress and some in Western suits" loading="lazy">
+          <figcaption>Exiles worked from Japan too. Sun Yat-sen with Japanese supporters in Tokyo, 1900.</figcaption>
+        </figure>
+      </div>
+      <figure class="chartfig">
+        <figcaption class="chart-h"><b>When the words arrived</b> For each word, the earliest modern use found for this essay in Japan and in Chinese, Hong Kong included. For fourteen of the twenty, the earliest Chinese use is from 1895 or later. Choose a word to open its page.</figcaption>
+        <div class="chart-box" id="arrivals-box"><svg id="arrivals-svg" role="img" aria-label="Chart of the twenty words, 1840 to 1912: earliest use found in Japan and in Chinese for each"></svg></div>
+      </figure>
+      <div class="t">
+        <p>Sometimes you can catch a writer in the act. In 1902 Liang listed the four liberties Europeans had fought for. The fourth he called <span lang="zh-Hant">生計上之自由</span>, liberty of livelihood, and he added a note: “what the Japanese call <span lang="zh-Hant">經濟上自由</span>.” <span lang="zh-Hant">經濟</span> was still a foreign word, and he expected his readers to need the explanation.</p>
+        <figure class="mn por oval small">
+          <img src="img/zou-rong.jpg" width="560" height="814" alt="Portrait photograph of Zou Rong as a young man" loading="lazy">
+          <figcaption>Zou Rong (1885–1905).</figcaption>
+        </figure>
+        <p>By 1903 the new words were the language of revolution. Zou Rong’s pamphlet <span lang="zh-Hant">革命軍</span>, <cite>The Revolutionary Army</cite>, calls revolution “a universal law of evolution”, and it ends with a cheer.</p>
+        <figure class="cheer">
+          <p lang="zh-Hant">中華共和國萬歲！</p>
+          <figcaption>“Long live the Chinese Republic!” The last line of <span lang="zh-Hant">革命軍</span>, 1903.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 5 The war of new words: ink -->
+<section id="c5" class="band night dict">
+  <div class="wrap">
+    <h2>Yan Fu’s war of words</h2>
+    <div class="t">
+      <figure class="mn por oval small">
+        <img src="img/yan-fu.jpg" width="380" height="500" alt="Portrait of Yan Fu" loading="lazy">
+        <figcaption>Yan Fu (1854–1921).</figcaption>
+      </figure>
+      <p>Not everyone welcomed them. The translator Yan Fu, who had trained at the Royal Naval College in Britain, opposed taking Japanese terms over wholesale and made his own from classical Chinese. Evolution was <span lang="zh-Hant">天演</span>, and his version of Thomas Huxley, <span lang="zh-Hant">天演論</span>, spread across China as soon as it appeared in 1898. Economics was <span lang="zh-Hant">計學</span>. Society was <span lang="zh-Hant">群</span>, the group. Rights were <span lang="zh-Hant">天直</span> and <span lang="zh-Hant">民直</span>.</p>
+      <figure class="mn vq mid">
+        <p class="v" lang="zh-Hant">中文自繇，<br>常含放誕、<br>恣睢、<br>無忌憚諸劣義</p>
+        <figcaption>In Chinese, <span lang="zh-Hant">自繇</span> often carries the bad senses of recklessness, wilfulness and lawlessness. Yan Fu, 1903.</figcaption>
+      </figure>
+      <p>He even wrote liberty as <span lang="zh-Hant">自繇</span>, he said only to mark it as a term of art, and warned that in Chinese the word “often carries the bad senses of recklessness, wilfulness and lawlessness”.</p>
+      <p>The historian Huang Ko-wu calls the contest that followed “the war of new terms”. Yan Fu’s words were elegant, but the Japanese ones came in families (<span lang="zh-Hant">社會, 社會學, 社會主義</span>) and travelled in newspapers, textbooks and encyclopaedias. By the 1920s, Huang finds, most of the Japanese terms had won. Even the office for standard terms that the Qing court set up at the end of 1909, with Yan Fu as its chief editor, chose <span lang="zh-Hant">社會</span> for “society”.</p>
+    </div>
+    <h3 class="lost-h">Eighteen words that lost, who used them, and the word that won</h3>
+    <ul class="lost" id="lost-list"></ul>
+  </div>
+</section>
+
+<!-- ============================================================ 6 and 7: newsprint -->
+<section id="c6" class="band news">
+  <div class="wrap">
+    <h2>Words that went the other way</h2>
+    <div class="t">
+      <figure class="mn por oval small">
+        <img src="img/martin.jpg" width="560" height="792" alt="Portrait photograph of W. A. P. Martin" loading="lazy">
+        <figcaption>W. A. P. Martin (1827–1916), in a portrait published in 1901.</figcaption>
+      </figure>
+      <p>Not every word was made in Japan. <span lang="zh-Hant">權利</span>, rights, was first used in that sense by the American missionary W. A. P. Martin, in Beijing in 1864, in his Chinese translation of Henry Wheaton’s <cite>Elements of International Law</cite>. In the classics <span lang="zh-Hant">權利</span> had meant power and profit, the things a gentleman is not moved by. Lobscheid left it out, Japanese lawyers took it up, and it became common in Chinese only around 1900, when Chinese students translated Japanese law books.</p>
+      <figure class="mn por">
+        <img src="img/wanguo-1864.jpg" width="600" height="815" alt="Title page of 萬國公法 with the title in seal script between two columns of smaller characters" loading="lazy">
+        <figcaption>The title page of Martin’s <span lang="zh-Hant">萬國公法</span>, dated the winter of 1864. This copy is listed on Wikimedia Commons as a Japanese edition of 1865.</figcaption>
+      </figure>
+      <p><span lang="zh-Hant">民主</span> had the strangest journey. In the <cite>Book of Documents</cite> it means “the lord of the people”: a king. Martin used <span lang="zh-Hant">民主之國</span> for a republic. In 1895 Taiwan, refusing to be handed over to Japan, declared itself the <span lang="zh-Hant">臺灣民主國</span>, with a <span lang="zh-Hant">總統</span> at its head, and in the late 1890s a Tianjin newspaper could use <span lang="zh-Hant">民主</span> for the American president. Only after <span lang="zh-Hant">民主主義</span> came in from Japanese, early in the twentieth century, did <span lang="zh-Hant">民主</span> settle down as democracy.</p>
+      <figure class="mn seal-txt">
+        <p lang="zh-Hant"><span>臺灣民</span><span>主國總</span><span>統之印</span></p>
+        <figcaption>The inscription on the seal of the president of the <span lang="zh-Hant">臺灣民主國</span>, 1895, set here in type.</figcaption>
+      </figure>
+      <p>And one word stayed at home. From the 1850s Japan called a president <span lang="ja">大統領</span>. Chinese tried <span lang="zh-Hant">伯理璽天德</span>, a rendering of the sound, and <span lang="zh-Hant">總統領</span>, and settled on <span lang="zh-Hant">總統</span>: the title of Taiwan’s short-lived republic in 1895, and of China’s first president in 1912. <span lang="ja">大統領</span> made it into the Chinese dictionary <span lang="zh-Hant">辭源</span> in 1915, but it is not an entry in <span lang="zh-Hant">辭海</span>, published in 1936.</p>
+    </div>
+
+    <h2 id="c7" class="h-today">What the words still carry</h2>
+    <div class="langs" aria-label="自由 in four languages">
+      <div><b lang="zh-Hant">自由</b><span>Chinese, <i>zìyóu</i></span></div>
+      <div><b lang="ja">自由</b><span>Japanese, <i>jiyū</i></span></div>
+      <div><b lang="ko">자유</b><span>Korean, <i>jayu</i></span></div>
+      <div><b lang="vi" class="vi">tự do</b><span>Vietnamese</span></div>
+    </div>
+    <div class="t">
+      <p>Today these words are shared across East Asia. <span lang="zh-Hant">自由</span> is <i>jiyū</i> in Japanese, <span lang="ko">자유</span> <i>(jayu)</i> in Korean and <i>tự do</i> in Vietnamese. <span lang="zh-Hant">社會</span> is <i>shakai</i>, <span lang="ko">사회</span> <i>(sahoe)</i> and <i>xã hội</i>. They were put together over half a century, in Hong Kong, Beijing, Tokyo, Yokohama and Shanghai, by missionaries, translators, students and exiles.</p>
+      <p>They also carry their history inside them. <span lang="zh-Hant">權利</span> still has <span lang="zh-Hant">利</span>, profit, in it. Yan Fu worried that <span lang="zh-Hant">自由</span> would be heard as doing as you please. And anyone who argues for <span lang="zh-Hant">民主</span> in Chinese is using a word that once meant a king.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ the twenty words -->
+<section class="band" id="words" aria-labelledby="h-words">
+  <div class="wrap">
+    <h2 id="h-words">The twenty words</h2>
+    <p class="index-note">In the order of Lobscheid’s dictionary. Each opens a page with the dictionary entries, a classical source and every dated use found.</p>
+    <div class="index-h" aria-hidden="true"><span>English</span><span>Today</span><span>Lobscheid, 1866</span><span>In Chinese by</span></div>
+    <ol class="index" id="cards"></ol>
+  </div>
+</section>
+
+<!-- ============================================================ about -->
+<section class="band news" id="about" aria-labelledby="h-about">
+  <div class="wrap about">
+    <div class="t">
+      <h2 id="h-about">How this was put together</h2>
+      <p>Every dictionary entry here was read from the page scans of both editions at the Internet Archive, and each word page links to the exact page. Japanese first uses come from the <cite>Nihon Kokugo Daijiten</cite> (Shogakukan), read on Kotobank. Classical quotations and most Chinese texts of 1895–1910 were checked word for word on Chinese Wikisource. Some dates come from summaries of published scholarship on Wikipedia, and on the word pages their sources are marked with an asterisk. The figure of 62 per cent for translations from Japanese is the one given in Wikipedia’s article “Wasei-kango”.</p>
+      <p>Two dictionaries are not a language: a word missing from Lobscheid may still have been in use. “Earliest found” means the earliest use found while writing this, not the first ever. The Japanese dates come from one dictionary, which lists early examples but not always the first. The grouping of the words by how they travelled is this essay’s own.</p>
+      <details>
+        <summary>How the page is made</summary>
+        <p>Plain HTML, CSS and JavaScript, with no framework. The essay is written straight into <code>index.html</code>. <code>data.js</code> holds the twenty words: readings, quotations, dictionary entries and dated uses. <code>app.js</code> draws the chart, the index and the word pages from that data, choosing a page from the address after the # sign. The dictionary pictures are crops of the archive.org scans, in <code>scans/</code>. The other pictures are in <code>img/</code>, and the two section backgrounds are made from the same dictionary crops.</p>
+      </details>
+    </div>
+    <div class="refs-col">
+      <h3>Sources</h3>
+      <ul class="refs">
+        <li>W. Lobscheid, <cite>English and Chinese Dictionary, with the Punti and Mandarin Pronunciation</cite>, 4 vols. Hong Kong: Daily Press, 1866–69. <a href="https://archive.org/details/lobscheid-english-and-chinese-dictionary-1866-69-volumes-1-4">Scans</a>.</li>
+        <li>W. Lobscheid, revised and enlarged by Tetsujiro Inouye, <cite>An English and Chinese Dictionary</cite>. Tokyo: J. Fujimoto, 1883–84. <a href="https://archive.org/details/chinesedienglish00lobsrich">Scans</a>.</li>
+        <li><cite>Nihon Kokugo Daijiten</cite>, selected edition. Shogakukan. On <a href="https://kotobank.jp/">Kotobank</a>.</li>
+        <li>Texts of Liang Qichao, Yan Fu, Zou Rong, Tan Sitong, Feng Ziyou and the classics, on <a href="https://zh.wikisource.org/">Chinese Wikisource</a>.</li>
+        <li>Chen Liwei <span lang="zh-Hant">陳力衛</span>, <span lang="zh-Hant">〈近代中日概念的形成及其相互影響──以「民主」與「共和」為例〉</span>, <cite lang="zh-Hant">東亞觀念史集刊</cite> 1 (2011): 149–178.</li>
+        <li>Huang Ko-wu <span lang="zh-Hant">黃克武</span>, <span lang="zh-Hant">〈新名詞之戰：清末嚴復譯語與和製漢語的競賽〉</span>, <cite lang="zh-Hant">中央研究院近代史研究所集刊</cite> 62 (2008): 1–42.</li>
+        <li>Lin Laifan <span lang="zh-Hant">林来梵</span>, <span lang="ja">〈近代中国への自由・権利概念の移植〉</span>, <cite lang="ja">北大法学論集</cite> 69.2 (2018).</li>
+        <li>Wikipedia, “<a href="https://en.wikipedia.org/wiki/Wasei-kango">Wasei-kango</a>” and “<a href="https://zh.wikipedia.org/wiki/和製漢語">和製漢語</a>”, for summaries of the work above.</li>
+      </ul>
+      <h3 class="pics-h">Pictures</h3>
+      <p class="pics-note">From Wikimedia Commons, in the public domain unless marked. Cropped, resized, and in two cases corrected for colour.</p>
+      <ul class="refs pics">
+        <li><a href="https://commons.wikimedia.org/wiki/File:Stanford%27s_map_of_the_empires_of_China_and_Japan_with_the_adjacent_parts_of_the_Russian_Empire,_India,_Burma_etc._LOC_2006458442.jpg">Stanford’s map of the empires of China and Japan</a>, 1880 (Library of Congress).</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Five-part_Panorama_of_Hong_Kong_(about_1864,_Felice_Beato,_Henry_Hering).jpg">Five-part panorama of Hong Kong</a>, about 1864, Felice Beato and Henry Hering (CC0).</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Inoue_Tetsujiro,_Director_of_the_College_of_Literature_at_Imperial_University_of_Tokyo.jpg">Inoue Tetsujirō</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Rokumei-kan_ni_okeru_kifujin_jizenkai_no_zu.jpg">Charity bazaar at the Rokumeikan</a>, Yōshū Chikanobu, 1887.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Celebrating_the_Promulgation_of_the_Meiji_Constitution_by_Kobayashi_Ikuhide.jpg">Celebrating the Promulgation of the Meiji Constitution</a>, Kobayashi Ikuhide, 1889 (Honolulu Museum of Art).</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Fukuzawa_Yukichi.jpg">Fukuzawa Yukichi</a>, and the <a href="https://commons.wikimedia.org/wiki/File:Fukuzawa_Yukichi_-_Seiyo-jijo.jpg">title page of Seiyō jijō</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Full_Map_of_Yokohama_Port_by_Hashimoto_Sadahide_1859-1860.jpg">Complete map of the open port of Yokohama</a>, Hashimoto Sadahide, 1859–60.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Liang_Qichao_portrait.jpg">Liang Qichao</a>, 1910, and <a href="https://commons.wikimedia.org/wiki/File:NLC404-01J000591-11929_新民叢報_1902年1期.pdf">新民叢報 no. 1, 1902</a> (National Library of China scan).</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Sun_Yat_Sen_in_Japan_1900.png">Sun Yat-sen in Japan</a>, 1900.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Zourong.jpg">Zou Rong</a>, <a href="https://commons.wikimedia.org/wiki/File:Yan_fu.jpg">Yan Fu</a> and <a href="https://commons.wikimedia.org/wiki/File:W._A._P._Martin.jpg">W. A. P. Martin</a> (published 1901).</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Bankoku_kouhou.png">萬國公法, title page</a>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</div>
+
+<article id="word" hidden></article>
+</main>
+
+<footer class="foot night">
+  <div class="wrap">
+    <p>Round trip, by Jason Cheung. Written and made in December 2026 with the help of Claude. Dictionary scans from the Internet Archive, other pictures from Wikimedia Commons, all in the public domain or free to use.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
